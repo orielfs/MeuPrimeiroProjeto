@@ -1,0 +1,16 @@
+.class{
+    background-image: url("img/paper.gif");
+}
+ {
+    background-color: rgb(128, 50, 205);
+    }
+    span {
+    background-color: LightBlue;
+    }
+
+    img {
+        float: left;
+        margin-right: 10px;
+        width: 250px;
+        }
+                        

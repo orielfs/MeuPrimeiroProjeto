@@ -1,0 +1,61 @@
+
+body{
+    background-image: url("paper.gif");
+}
+.tip::before{
+    content: "\261E";
+    margin-right: 10px;
+    text-decoration: underline !important ;
+}
+table{
+    width: 500px;
+}
+
+td{
+    border: 1px dotted #666;
+    padding: 5px;
+}
+
+td a{
+    color: #3b5998;
+}
+
+.expense, .profit{
+    font-weight: bold;
+}
+
+.expense{ color: red;}
+.profit{color: green;}
+
+.actions a{
+    font-size: 0.9em;
+    color: white;
+    padding: 2px 5px;
+    background-color: #3b5998;
+    text-decoration: none;
+}
+@media print{
+    *{
+        color: #000 !important;
+    }
+   table{
+    width: 100%;
+   }
+   td{
+    border-color: #000;
+   }
+}
+
+.expense::before {
+    content: "- ";
+    }
+    .expense::after {
+    content: " - Despesa";
+    }
+    .profit::before {
+    content: "+ ";
+    }
+    .profit::after {
+    content: " - Receita";
+    
+    }
